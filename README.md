@@ -18,7 +18,7 @@
 
 <td width="40%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/bayorbae/bayorbae/main/avatar.png" width="115">
+<img src="https://github.com/bayorbae/bayorbae/blob/00040975044ffecfab008ee32052742ac625869c/Unknown%20354.jpeg" width="115" height=“200”>
 
 </td>
 
