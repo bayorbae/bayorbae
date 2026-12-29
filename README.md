@@ -53,12 +53,6 @@ wip
 <br><br>
 </details>
 
-<details>
-<summary><b>𐂂 filler</b></summary>
-<br>
-wip
-<br><br>
-</details>
 
 </td>
 </tr>
