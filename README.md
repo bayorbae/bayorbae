@@ -1,95 +1,76 @@
-
 <div align="center">
 
-<table width="700" border="1" cellpadding="12" cellspacing="0">
-<tr>
-<td colspan="3" bgcolor="#70243b">
+<table width="450" border="1" cellpadding="7" cellspacing="0">
 
-<h2>✦ @BAYORBAE 🌀</h2> 
-<p>oh man, are you cereal?　♪　obstacles by syd matters</p>
+<tr>
+<td bgcolor="#0d1117" align="middle">
+
+<p>”oh man, are you cereal?”　✧　est. 2026</p>
 
 </td>
 </tr>
 
 <tr>
+<td bgcolor="#151b23">
 
-<td width="35%" align="center" bgcolor="#171b24">
+<table width="100%" border="0" cellpadding="5" cellspacing="0">
+<tr>
 
+<td width="40%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/bayorbae/bayorbae/main/avatar.png" width="115">
+
+</td>
+
+<td width="60%" valign="top">
+
+<h2>@BAYORBAE</h2>
+
+she her⠀·⠀bi taken
 <br>
-
-<img src="https://placehold.co/180x200/252b36/e5e5e5?text=YOUR+IMAGE" width="170">
-
-<br><br>
-
-<img src="https://placehold.co/180x200/252b36/e5e5e5?text=YOUR+IMAGE" width="170">
-
-<br><br>
-
-<td width="65%" bgcolor="#171b24">
-
-<img src="https://placehold.co/180x200/252b36/e5e5e5?text=YOUR+IMAGE" width="170">
-
-<h2>koi</h2>
-
-<p>she  her</p>
-
-<p>bi cisgirl</p>
+🇻🇳🇵🇭⠀||⠀gmt-4
 
 <hr>
 
 <details>
 <summary><b>𐂂 info</b></summary>
-
 <br>
-
 wip
-
 <br><br>
-
 </details>
 
 <details>
 <summary><b>𐂂 interests</b></summary>
-
 <br>
-
 wip
-
-<br>
-
+<br><br>
 </details>
 
 <details>
 <summary><b>𐂂 dni</b></summary>
-
 <br>
-
 wip
-
-<br>
-
+<br><br>
 </details>
 
 <details>
 <summary><b>𐂂 filler</b></summary>
-
 <br>
-
 wip
-
 <br><br>
-
 </details>
 
 </td>
+</tr>
+</table>
 
+</td>
 </tr>
 
 <tr>
-<td colspan="3" bgcolor="#70243b" align="center">
+<td bgcolor="#0d1117" align="center">
 
-
-<sub>🤔🤔</sub>
+✦ 🤔🤔🤔 ✦
 
 </td>
 </tr>
